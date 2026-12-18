@@ -1,0 +1,18 @@
+Best model: Logistic Regression
+Accuracy: 1.000
+F1-score: 1.000
+
+              precision    recall  f1-score   support
+
+    Negative       1.00      1.00      1.00        66
+    Positive       1.00      1.00      1.00        69
+
+    accuracy                           1.00       135
+   macro avg       1.00      1.00      1.00       135
+weighted avg       1.00      1.00      1.00       135
+
+Sample predictions:
+  Positive (84%)  "This product is amazing, I love it!"
+  Negative (90%)  "Worst purchase ever, it broke in a day."
+  Positive (80%)  "Decent quality for the price, works fine."
+  Negative (81%)  "Terrible service and the item was damaged."
