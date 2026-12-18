@@ -45,14 +45,17 @@ python -m unittest discover tests
 ## Results
 | Model | Accuracy | F1-score |
 |-------|----------|----------|
-| Logistic Regression | (add) | (add) |
-| Naive Bayes | (add) | (add) |
+| Logistic Regression | 1.000 | 1.000 |
+| Naive Bayes | 1.000 | 1.000 |
 
 ![Model Comparison](outputs/model_comparison.png)
 ![Confusion Matrix](outputs/confusion_matrix.png)
 
 ## Sample Predictions
-(paste the prediction lines from your terminal)
+Positive (84%)  "This product is amazing, I love it!"
+Negative (90%)  "Worst purchase ever, it broke in a day."
+Positive (80%)  "Decent quality for the price, works fine."
+Negative (81%)  "Terrible service and the item was damaged."
 
 ## Note
 The included dataset is synthetic, generated for demonstration, so scores are higher than on real-world reviews.
